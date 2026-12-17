@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Growtion</title>
+<style>
+:root{--bg:#F4F1DE;--text:#0D1B2A;--muted:#415A77;--border:#D4C4A8}
+@media(prefers-color-scheme:dark){:root{--bg:#0D1B2A;--text:#F4F1DE;--muted:#C9BFA8;--border:#2E3D57}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 24px;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+main{width:100%;max-width:640px;text-align:center}
+.logo{display:block;width:min(240px,70%);height:auto;margin:0 auto 40px}
+.logo-dark{display:none}
+@media(prefers-color-scheme:dark){.logo-light{display:none}.logo-dark{display:block}}
+h1{font-size:1.75rem;line-height:1.2;margin:0 0 12px}
+p{margin:0;color:var(--muted);font-size:1.0625rem}
+section+section{margin-top:32px;padding-top:32px;border-top:1px solid var(--border)}
+@media(min-width:768px){h1{font-size:2.25rem}p{font-size:1.1875rem}.logo{width:300px}}
+@media(min-width:1440px){h1{font-size:2.75rem}.logo{width:340px;margin-bottom:56px}}
+</style>
+</head>
+<body>
+<main>
+<img class="logo logo-light" src="logo-light.svg" alt="Growtion">
+<img class="logo logo-dark" src="logo-dark.svg" alt="" aria-hidden="true">
+<section lang="fr">
+<h1>Growtion arrive bientôt.</h1>
+<p>Votre boutique en ligne, pensée pour les vendeurs en Tunisie.</p>
+</section>
+<section lang="ar" dir="rtl">
+<h1>Growtion قريبًا.</h1>
+<p>متجرك الإلكتروني، مصمَّم للبائعين في تونس.</p>
+</section>
+<section lang="en">
+<h1>Growtion is coming soon.</h1>
+<p>Your online shop, made for sellers in Tunisia.</p>
+</section>
+</main>
+</body>
+</html>
